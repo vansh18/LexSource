@@ -1,0 +1,324 @@
+[
+  {
+    "id": "DPDP-ACT-01",
+    "source_pdf": "The Digital Personal Data Protection Act, 2023.pdf",
+    "question": "What conditions apply when a Data Principal gives consent for processing personal data?",
+    "expected_sections": [
+      "Section 6"
+    ]
+  },
+  {
+    "id": "DPDP-ACT-02",
+    "source_pdf": "The Digital Personal Data Protection Act, 2023.pdf",
+    "question": "On what grounds may personal data be processed for certain legitimate uses without consent?",
+    "expected_sections": [
+      "Section 7"
+    ]
+  },
+  {
+    "id": "DPDP-ACT-03",
+    "source_pdf": "The Digital Personal Data Protection Act, 2023.pdf",
+    "question": "What duties does a Data Fiduciary have to keep personal data accurate, secure, and limited to its purpose?",
+    "expected_sections": [
+      "Section 8"
+    ]
+  },
+  {
+    "id": "DPDP-ACT-04",
+    "source_pdf": "The Digital Personal Data Protection Act, 2023.pdf",
+    "question": "What special obligations apply to a Significant Data Fiduciary?",
+    "expected_sections": [
+      "Section 10"
+    ]
+  },
+  {
+    "id": "DPDP-ACT-05",
+    "source_pdf": "The Digital Personal Data Protection Act, 2023.pdf",
+    "question": "What rights does a Data Principal have to access information about processing and seek correction or erasure?",
+    "expected_sections": [
+      "Section 11",
+      "Section 12"
+    ]
+  },
+  {
+    "id": "DPDP-ACT-06",
+    "source_pdf": "The Digital Personal Data Protection Act, 2023.pdf",
+    "question": "What penalties can be imposed for failing to take reasonable security safeguards to prevent a personal data breach?",
+    "expected_sections": [
+      "Section 33",
+      "Schedule"
+    ]
+  },
+  {
+    "id": "DPDP-ACT-07",
+    "source_pdf": "The Digital Personal Data Protection Act, 2023.pdf",
+    "question": "When does the Act come into force, and can different provisions commence on different dates?",
+    "expected_sections": [
+      "Section 1"
+    ]
+  },
+  {
+    "id": "DPDP-RULES-01",
+    "source_pdf": "DPDP_Rules_2025_English_only.pdf",
+    "question": "What information must a notice to a Data Principal contain when requesting consent?",
+    "expected_sections": [
+      "Rule 3"
+    ]
+  },
+  {
+    "id": "DPDP-RULES-02",
+    "source_pdf": "DPDP_Rules_2025_English_only.pdf",
+    "question": "What steps must a Data Fiduciary take to publish contact information for questions about personal data processing?",
+    "expected_sections": [
+      "Rule 9"
+    ]
+  },
+  {
+    "id": "DPDP-RULES-03",
+    "source_pdf": "DPDP_Rules_2025_English_only.pdf",
+    "question": "What reasonable security safeguards must a Data Fiduciary implement to protect personal data?",
+    "expected_sections": [
+      "Rule 6"
+    ]
+  },
+  {
+    "id": "DPDP-RULES-04",
+    "source_pdf": "DPDP_Rules_2025_English_only.pdf",
+    "question": "How and when must a Data Fiduciary notify affected Data Principals after a personal data breach?",
+    "expected_sections": [
+      "Rule 7"
+    ]
+  },
+  {
+    "id": "DPDP-RULES-05",
+    "source_pdf": "DPDP_Rules_2025_English_only.pdf",
+    "question": "What additional information must be provided when a Data Principal requests a summary of their personal data and processing activities?",
+    "expected_sections": [
+      "Rule 14"
+    ]
+  },
+  {
+    "id": "DPDP-RULES-06",
+    "source_pdf": "DPDP_Rules_2025_English_only.pdf",
+    "question": "How long must a Data Fiduciary retain personal data and associated logs when the purpose is no longer served?",
+    "expected_sections": [
+      "Rule 8"
+    ]
+  },
+  {
+    "id": "DPDP-RULES-07",
+    "source_pdf": "DPDP_Rules_2025_English_only.pdf",
+    "question": "What additional obligations apply to a Significant Data Fiduciary under the Rules?",
+    "expected_sections": [
+      "Rule 13"
+    ]
+  },
+  {
+    "id": "IT-ACT-01",
+    "source_pdf": "it_act_2000_updated.pdf",
+    "question": "What compensation may be payable for unauthorised access, downloading, or damage to computer resources?",
+    "expected_sections": [
+      "Section 43"
+    ]
+  },
+  {
+    "id": "IT-ACT-02",
+    "source_pdf": "it_act_2000_updated.pdf",
+    "question": "When is a body corporate liable for negligence in protecting sensitive personal data?",
+    "expected_sections": [
+      "Section 43A"
+    ]
+  },
+  {
+    "id": "IT-ACT-03",
+    "source_pdf": "it_act_2000_updated.pdf",
+    "question": "What offence covers dishonestly or fraudulently using another person's electronic signature or password?",
+    "expected_sections": [
+      "Section 66C"
+    ]
+  },
+  {
+    "id": "IT-ACT-04",
+    "source_pdf": "it_act_2000_updated.pdf",
+    "question": "What offence applies to cheating by personation using a computer resource or communication device?",
+    "expected_sections": [
+      "Section 66D"
+    ]
+  },
+  {
+    "id": "IT-ACT-05",
+    "source_pdf": "it_act_2000_updated.pdf",
+    "question": "What offence applies to capturing or publishing images of a person's private area without consent?",
+    "expected_sections": [
+      "Section 66E"
+    ]
+  },
+  {
+    "id": "IT-ACT-06",
+    "source_pdf": "it_act_2000_updated.pdf",
+    "question": "What duties does an intermediary have to preserve and retain information?",
+    "expected_sections": [
+      "Section 67C"
+    ]
+  },
+  {
+    "id": "IT-ACT-07",
+    "source_pdf": "it_act_2000_updated.pdf",
+    "question": "When can an intermediary claim exemption from liability for third-party information?",
+    "expected_sections": [
+      "Section 79"
+    ]
+  },
+  {
+    "id": "DPDP-ACT-08",
+    "source_pdf": "The Digital Personal Data Protection Act, 2023.pdf",
+    "question": "On what grounds does the Act permit personal data to be processed?",
+    "expected_sections": [
+      "Section 4"
+    ]
+  },
+  {
+    "id": "DPDP-ACT-09",
+    "source_pdf": "The Digital Personal Data Protection Act, 2023.pdf",
+    "question": "What must a request for consent tell a Data Principal?",
+    "expected_sections": [
+      "Section 5"
+    ]
+  },
+  {
+    "id": "DPDP-ACT-10",
+    "source_pdf": "The Digital Personal Data Protection Act, 2023.pdf",
+    "question": "What requirements apply before processing a child’s personal data?",
+    "expected_sections": [
+      "Section 9"
+    ]
+  },
+  {
+    "id": "DPDP-ACT-11",
+    "source_pdf": "The Digital Personal Data Protection Act, 2023.pdf",
+    "question": "What right does a Data Principal have to seek grievance redressal?",
+    "expected_sections": [
+      "Section 13"
+    ]
+  },
+  {
+    "id": "DPDP-ACT-12",
+    "source_pdf": "The Digital Personal Data Protection Act, 2023.pdf",
+    "question": "Can a Data Principal nominate another person to exercise rights in case of death or incapacity?",
+    "expected_sections": [
+      "Section 14"
+    ]
+  },
+  {
+    "id": "DPDP-ACT-13",
+    "source_pdf": "The Digital Personal Data Protection Act, 2023.pdf",
+    "question": "What duties does the Act place on a Data Principal?",
+    "expected_sections": [
+      "Section 15"
+    ]
+  },
+  {
+    "id": "DPDP-ACT-14",
+    "source_pdf": "The Digital Personal Data Protection Act, 2023.pdf",
+    "question": "What categories of processing are exempted from provisions of the Act?",
+    "expected_sections": [
+      "Section 17"
+    ]
+  },
+  {
+    "id": "DPDP-RULES-08",
+    "source_pdf": "DPDP_Rules_2025_English_only.pdf",
+    "question": "How does a person apply to be registered as a Consent Manager, and what can the Board do if obligations are not followed?",
+    "expected_sections": [
+      "Rule 4"
+    ]
+  },
+  {
+    "id": "DPDP-RULES-09",
+    "source_pdf": "DPDP_Rules_2025_English_only.pdf",
+    "question": "What standards apply when the State processes personal data to provide a subsidy, benefit, service, certificate, licence or permit?",
+    "expected_sections": [
+      "Rule 5"
+    ]
+  },
+  {
+    "id": "DPDP-RULES-10",
+    "source_pdf": "DPDP_Rules_2025_English_only.pdf",
+    "question": "How must a Data Fiduciary verify consent before processing a child’s personal data?",
+    "expected_sections": [
+      "Rule 10"
+    ]
+  },
+  {
+    "id": "DPDP-RULES-11",
+    "source_pdf": "DPDP_Rules_2025_English_only.pdf",
+    "question": "How must a Data Fiduciary verify consent for a person with disability who has a lawful guardian?",
+    "expected_sections": [
+      "Rule 11"
+    ]
+  },
+  {
+    "id": "DPDP-RULES-12",
+    "source_pdf": "DPDP_Rules_2025_English_only.pdf",
+    "question": "What exemptions from child-data obligations are specified in the Rules?",
+    "expected_sections": [
+      "Rule 12"
+    ]
+  },
+  {
+    "id": "DPDP-RULES-13",
+    "source_pdf": "DPDP_Rules_2025_English_only.pdf",
+    "question": "What conditions may the Central Government impose on transfer of personal data outside India?",
+    "expected_sections": [
+      "Rule 15"
+    ]
+  },
+  {
+    "id": "IT-ACT-08",
+    "source_pdf": "it_act_2000_updated.pdf",
+    "question": "When can electronic records and electronic signatures be used to file forms or applications with government agencies?",
+    "expected_sections": [
+      "Section 6"
+    ]
+  },
+  {
+    "id": "IT-ACT-09",
+    "source_pdf": "it_act_2000_updated.pdf",
+    "question": "What conditions apply to retaining electronic records under the Information Technology Act?",
+    "expected_sections": [
+      "Section 7"
+    ]
+  },
+  {
+    "id": "IT-ACT-10",
+    "source_pdf": "it_act_2000_updated.pdf",
+    "question": "Are contracts formed through electronic means legally valid under the Act?",
+    "expected_sections": [
+      "Section 10A"
+    ]
+  },
+  {
+    "id": "IT-ACT-11",
+    "source_pdf": "it_act_2000_updated.pdf",
+    "question": "What punishment applies to publishing or transmitting material containing a sexually explicit act in electronic form?",
+    "expected_sections": [
+      "Section 67A"
+    ]
+  },
+  {
+    "id": "IT-ACT-12",
+    "source_pdf": "it_act_2000_updated.pdf",
+    "question": "Under what conditions may the government direct interception, monitoring or decryption of information?",
+    "expected_sections": [
+      "Section 69"
+    ]
+  },
+  {
+    "id": "IT-ACT-13",
+    "source_pdf": "it_act_2000_updated.pdf",
+    "question": "When can a person be liable for disclosing personal information in breach of a lawful contract?",
+    "expected_sections": [
+      "Section 72A"
+    ]
+  }
+]

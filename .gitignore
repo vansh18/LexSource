@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Generated data
+data/uploads/*
+data/processed/*
+data/model_settings.json
+evaluation/results/*
+release/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+.pytest_tmp/

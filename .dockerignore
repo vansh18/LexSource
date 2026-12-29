@@ -1,0 +1,19 @@
+.git
+.pytest_cache
+**/__pycache__
+**/*.py[cod]
+**/venv
+**/.venv
+backend/tests
+backend/.pytest_cache
+**/node_modules
+**/dist
+**/.env
+**/.env.*
+data/*
+!data/library_sources/
+!data/library_sources/**
+data/library_sources/CCS_CONDUCT_RULES.pdf
+data/library_sources/Notification Notification No. 092025-Central Tax (Rate).pdf
+data/library_sources/SECURITIES AND EXCHANGE BOARD OF INDIA REGULATION.pdf
+evaluation/results/

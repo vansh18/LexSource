@@ -1,0 +1,52 @@
+[
+  {
+    "id": "REFUSAL-01",
+    "question": "What should a Data Fiduciary do after a personal data breach?",
+    "expected_answerable": true
+  },
+  {
+    "id": "REFUSAL-02",
+    "question": "What conditions apply when a Data Principal gives consent for processing personal data?",
+    "expected_answerable": true
+  },
+  {
+    "id": "REFUSAL-03",
+    "question": "What security safeguards should protect personal data from a breach?",
+    "expected_answerable": true
+  },
+  {
+    "id": "REFUSAL-04",
+    "question": "When may a body corporate be liable for negligence in protecting sensitive personal data?",
+    "expected_answerable": true
+  },
+  {
+    "id": "REFUSAL-05",
+    "question": "When may an intermediary claim exemption from liability for third-party information?",
+    "expected_answerable": true
+  },
+  {
+    "id": "REFUSAL-06",
+    "question": "What GST rate applies to goods in Schedule II of Notification 9/2025-Central Tax (Rate)?",
+    "expected_answerable": false
+  },
+  {
+    "id": "REFUSAL-07",
+    "question": "What trading window restrictions apply under SEBI's insider trading rules?",
+    "expected_answerable": false
+  },
+  {
+    "id": "REFUSAL-08",
+    "question": "Can a government servant accept customary hospitality under the CCS Conduct Rules?",
+    "expected_answerable": false
+  },
+  {
+    "id": "REFUSAL-09",
+    "question": "What income-tax deduction can a salaried employee claim for rent paid?",
+    "expected_answerable": false
+  },
+  {
+    "id": "REFUSAL-10",
+    "question": "How many hours of overtime must an employer pay under Indian labour law?",
+    "expected_answerable": false
+  }
+]
